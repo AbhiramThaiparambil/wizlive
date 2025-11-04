@@ -1,15 +1,15 @@
-import { Outlet } from "react-router-dom"
-import ResponsiveAppBar from "../components/navbar"
+import { Outlet } from "react-router-dom";
+import ResponsiveAppBar from "../components/navbar";
 
-const Layout =()=>{
-return <>
+const Layout = () => {
+  return (
+    <>
+      <ResponsiveAppBar />
+      <div className="pt-3">
+        <Outlet />
+      </div>
+    </>
+  );
+};
 
-<ResponsiveAppBar></ResponsiveAppBar>
-<div className="pt-3">
-    <Outlet />
-</div>
-</>
-
-}
-
-export default Layout
+export default Layout;
