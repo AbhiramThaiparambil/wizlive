@@ -1,5 +1,5 @@
 import { Outlet } from "react-router-dom";
-import ResponsiveAppBar from "../components/navbar";
+import ResponsiveAppBar from "../components/Navbar";
 
 const Layout = () => {
   return (

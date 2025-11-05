@@ -1,6 +1,7 @@
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Layout from "./pages/Layout";
 import LandingPage from "./components/LandingPage";
+import VideoChat from "./components/VideoChat";
 
 const Router = () => {
   const routers = createBrowserRouter([
@@ -11,6 +12,10 @@ const Router = () => {
         {
           path: "/",
           element: <LandingPage />,
+        },
+        {
+          path: "/chat",
+          element: <VideoChat />,
         },
       ],
     },
